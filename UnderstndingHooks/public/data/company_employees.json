@@ -1,0 +1,190 @@
+{
+  "company": "TechNova Solutions GmbH",
+  "lastUpdated": "2026-05-28",
+  "employees": [
+    {
+      "id": 1,
+      "employeeId": "EMP-1001",
+      "name": "Rajas Karnik",
+      "role": "Frontend Developer",
+      "department": "Web Development",
+      "location": "Frankfurt",
+      "accessLevel": "Admin",
+      "isActive": true,
+      "experience": 3,
+      "salary": 58000,
+      "skills": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Git"
+      ],
+      "projects": [
+        "Client Portal",
+        "Design System"
+      ],
+      "joiningDate": "2023-04-15"
+    },
+    {
+      "id": 2,
+      "employeeId": "EMP-1002",
+      "name": "Soham Gosavi",
+      "role": "Backend Developer",
+      "department": "API Development",
+      "location": "Berlin",
+      "accessLevel": "User",
+      "isActive": true,
+      "experience": 4,
+      "salary": 62000,
+      "skills": [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "REST API"
+      ],
+      "projects": [
+        "Order Service",
+        "Auth Service"
+      ],
+      "joiningDate": "2022-11-03"
+    },
+    {
+      "id": 3,
+      "employeeId": "EMP-1003",
+      "name": "Ananya Sharma",
+      "role": "UI/UX Designer",
+      "department": "Design",
+      "location": "Munich",
+      "accessLevel": "User",
+      "isActive": true,
+      "experience": 2,
+      "salary": 52000,
+      "skills": [
+        "Figma",
+        "Wireframing",
+        "User Research",
+        "Prototyping"
+      ],
+      "projects": [
+        "Mobile Redesign",
+        "Customer Dashboard"
+      ],
+      "joiningDate": "2024-01-10"
+    },
+    {
+      "id": 4,
+      "employeeId": "EMP-1004",
+      "name": "Vikram Mehta",
+      "role": "DevOps Engineer",
+      "department": "Cloud Infrastructure",
+      "location": "Hamburg",
+      "accessLevel": "Admin",
+      "isActive": false,
+      "experience": 5,
+      "salary": 70000,
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "CI/CD"
+      ],
+      "projects": [
+        "Deployment Pipeline",
+        "Cloud Migration"
+      ],
+      "joiningDate": "2021-08-25"
+    },
+    {
+      "id": 5,
+      "employeeId": "EMP-1005",
+      "name": "Priya Nair",
+      "role": "QA Engineer",
+      "department": "Quality Assurance",
+      "location": "Cologne",
+      "accessLevel": "User",
+      "isActive": true,
+      "experience": 3,
+      "salary": 50000,
+      "skills": [
+        "Cypress",
+        "Manual Testing",
+        "Automation",
+        "Jira"
+      ],
+      "projects": [
+        "Regression Suite",
+        "Payment Testing"
+      ],
+      "joiningDate": "2023-06-19"
+    },
+    {
+      "id": 6,
+      "employeeId": "EMP-1006",
+      "name": "Daniel Weber",
+      "role": "Project Manager",
+      "department": "Operations",
+      "location": "Frankfurt",
+      "accessLevel": "Manager",
+      "isActive": true,
+      "experience": 6,
+      "salary": 76000,
+      "skills": [
+        "Agile",
+        "Scrum",
+        "Stakeholder Management",
+        "Reporting"
+      ],
+      "projects": [
+        "CRM Rollout",
+        "Internal Tools"
+      ],
+      "joiningDate": "2020-03-12"
+    },
+    {
+      "id": 7,
+      "employeeId": "EMP-1007",
+      "name": "Neha Kulkarni",
+      "role": "Data Analyst",
+      "department": "Business Intelligence",
+      "location": "Düsseldorf",
+      "accessLevel": "User",
+      "isActive": true,
+      "experience": 2,
+      "salary": 54000,
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Python",
+        "Excel"
+      ],
+      "projects": [
+        "Sales Analytics",
+        "Customer Insights"
+      ],
+      "joiningDate": "2024-05-06"
+    },
+    {
+      "id": 8,
+      "employeeId": "EMP-1008",
+      "name": "Lukas Schneider",
+      "role": "Security Engineer",
+      "department": "Cybersecurity",
+      "location": "Stuttgart",
+      "accessLevel": "Admin",
+      "isActive": false,
+      "experience": 7,
+      "salary": 82000,
+      "skills": [
+        "Network Security",
+        "IAM",
+        "SIEM",
+        "Risk Assessment"
+      ],
+      "projects": [
+        "Access Review",
+        "Security Audit"
+      ],
+      "joiningDate": "2019-10-28"
+    }
+  ]
+}
